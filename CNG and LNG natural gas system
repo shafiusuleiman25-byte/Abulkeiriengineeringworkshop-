@@ -1,0 +1,5 @@
+| Record | Purpose |
+| --- | --- |
+| `A` record | Points domain to your server IP |
+| `TXT` record | Google domain verification |
+| `CNAME` | `www` → your main domain (optional) |
